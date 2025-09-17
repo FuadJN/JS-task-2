@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // ## Task-23
+        // Müxtəlif müqayisə operatorları ilə 5 ifadə yazın.
+        // value dəyişəni üçün müxtəlif müqayisə operatorları ilə 5 ifadə yazın,
+        // hansıki əməliyyat nəticəsi value = 10 üçün true və value = 20 üçün false olacaq.
+
+        // let a = 10;
+        // let b = 20;
+        // console.log(a < b)
+        // console.log(a !=b)
+        // console.log (a > b)
+        // console.log (a >= b)
+        // console.log (a <= b)
+
+        // ## Task-24
+        // İstifadəçidən yaşını soruşun.
+        // Əgər yaşı 18-dən azdırsa, o zaman brauzerdə «Access denied» bildirişi çıxarın.
+        // Əks halda «Access granted» bildirişini çıxarın.
+        
+        // let userAge= prompt("Enter your age")
+        // let age = 18;
+        // if(userAge >= 18){
+        //     console.log("Access granted");
+        //     ("Access granted")
+        // } else{
+        //     console.log("Access denied");
+        // }
+
+        // ## Task-25
+
+        // Üç ədədin ortancılını tapmaq üçün proqram yazın.
+        // İstifadəçidən bir bildirişlə üç ikireqemli ədəd daxil etməsini xahiş edin.
+        // Konsola orta ədədi, yəni nə ən böyüyü, nə də ən kiçiyini çıxarmayın.
+        // İstifadəçi bir neçə eyni nömrə daxil edibsə, xəta bildirişi çıxarın.
+
+        // let numbers = prompt("3 ededi vergulle daxil et(mes: 3,6,9)")
+        // let ededler =numbers.split(",").map(Number);
+        // let  bir = ededler[0];
+        // let iki = ededler[1]
+        // let uc = ededler[2]
+        // if( bir === iki || iki ==  uc || bir === uc){
+        //     console.log("Eyni ededleri daxil etmeyin");
+            
+        // }else{
+        //     ededler.sort((a, b) => a - b);
+        //     console.log("Ortancil eded ", ededler [1]);
+            
+        // }
+        
+        
+
+        // ## Task-26
+
+        // İstifadəçidən bir il daxil etməsini soruşun və ilin uzun il olub olmadığını yoxlayın.  
+        // Uzun il 4-ə qalıqsız bölünən ildir.  
+        // Daxil edilmiş il uzun ildirsə, konsola mesaj cıxarın.  
+        // «İl uzun il deyil» və ya «İl uzun ildir» mesajını çıxarın
+
+        // let year = prompt("enter year")
+        // let a = year % 4
+        // if(a == 0){
+        //     console.log("İl uzun ildir");
+        // }
+        // else if(a > 0){
+        //     console.log("İl uzun il deyil")
+        // }
+        
+        // ## Task-31
+
+        // let p = 8; //7, 6, 7, 8    yekun: p=8, q=16
+        // let q = p-- - --p + p++ + ++p; //16 yekun: p=8, q=16
+        // console.log(p, q);
+
+        // ## Task-32
+
+        // let a = 6, b = 4, c = 2;
+        // let x = ++a - b-- + c++ - --b + a++; // x=13
+        // let y = a-- + --c - ++b + x++ - --a;
+        // console.log(a, b, c, x, y);
+
+        // //a=7, 8    ya=7, 6         y=14
+        // //b=3, 2    yc=2
+        // //c=3       yb=3
+        // //x=13      yx=14           yekun: a=6, b=3, c=2, x=14, y=14
+
+        // ## Task-33
+
+        // let a = 7, b = 3, c = 5;
+        // let x = a-- - ++b + c++ - --a + b++ - --c + a++ - b-- + c++;
+        // let y = --x + a++ - --b + c-- - x++ + ++a - b++ + --c - x--;
+        // let z = a-- + ++b - --c + x++ - --y + b-- - ++x + c++ - --a + y++;
+        // console.log(a, b, c, x, y, z);
+
+        // ## Task-34
+
+        // Ədədin Müsbət, Mənfi və ya Sıfır Olduğunu Yoxla
+        // Verilmiş ədədin müsbət, mənfi və ya sıfır olduğunu müəyyən edin.
+
+        // let a= prompt("eded daxil edin")
+        // if(a > 0){
+        //     alert("Daxil edilmis eded musbetdir")
+        // }
+        // else if(a == 0){
+        //     alert("Daxil edilmis eded o-dir")
+        // }
+        // else(a < 0){
+        //     alert("Daxil edilmis eded menfidir")
+        // }
+
+        // ## Task-35
+
+        // Üç Ədəddən Ən Böyüyünü Tap
+        // let a = 5, b = 8, c = 3;
+        // let a = 5;
+        // let b = 8;
+        // let c = 3;
+        // let enBe
+        // if(a > b && a > c){
+        //     enBe = a;
+        // }else if(b > a && b > c){
+        //     enBe = b;
+        // }else(c)
+        // console.log(enBe);
+        
+
+        // ## Task-36
+        
+        // Cüt və ya Tək Ədəd
+        // Verilmiş ədədin cüt və ya tək olduğunu ternary operatoru ilə müəyyən edin.
+
+        // let a = +prompt("eded daxil edin")
+        // if( a % 2 == 0 ){
+        //      console.log("eded cutdur")
+        // }else {
+        //     console.log("eded tekdir")
+        // }
+
+        // let b = +prompt("eded daxil eidn")
+        // console.log(b % 2 == 0 ? "eded cudtdur" : "eded tekdir" );
+
+        // ## Task-37
+
+        // Kvadratın Sahəsi və Perimetri
+        // Bir tərəfi `a` olan kvadrat üçün sahəni və perimetri tapın.
+
+        // let a = 7;
+        // let sahe = a ** 2
+        // let perimetr = a * 4
+        // console.log(`Kvadratin sahei ${a ** 2}, Kvadratin perimetri ${a * 4}`);
+    </script>
+</body>
+</html>
